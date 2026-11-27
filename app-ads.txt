@@ -1,0 +1,15 @@
+# app-ads.txt — Reefbound: Tide's Haven (com.reefbound.piratecolony)
+#
+# HOW TO USE (before enabling live Rewarded Ads on Google Play):
+# 1. Host this file at the ROOT of the Developer Website domain registered in Google Play Console
+#    (for GitHub Pages: https://<your-user>.github.io/app-ads.txt).
+# 2. In Unity LevelPlay Dashboard -> Account / Setup -> app-ads.txt, copy the official lines for
+#    Unity Ads, ironSource, and any mediated networks you enable (e.g. Google AdMob, AppLovin)
+#    and paste them below, replacing the placeholder comments.
+# 3. Verify crawler status shows "Verified" in LevelPlay & AdMob before store launch
+#    (missing app-ads.txt can reduce ad fill rate and eCPM by 70-90%).
+#
+# Example lines (REPLACE with your real Publisher IDs from each dashboard):
+# unity3d.com, YOUR_UNITY_ADS_PUBLISHER_ID, DIRECT, 96c00f3c637c1f2e
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# ironsrc.com, YOUR_IRONSOURCE_PUBLISHER_ID, DIRECT, e1a5b5b6e3255540
